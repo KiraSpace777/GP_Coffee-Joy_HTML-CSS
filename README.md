@@ -1,9 +1,34 @@
-## COPY OF GROUP PROJECT (SOURCE):
-* GIT:      [https://github.com/tony-kobs/JoJo-team-project](https://github.com/tony-kobs/JoJo-team-project)
-* LivePage: [https://tony-kobs.github.io/JoJo-team-project/](https://tony-kobs.github.io/JoJo-team-project/)
+# ☕ Coffee Joy
 
+**Period:** February 2026  
+**Project Type & Role:** Group Project / Front-End Developer (Testimonial Section Owner)  
+
+🔗 **Live Demo:** [Coffee Joy Website](https://tony-kobs.github.io/JoJo-team-project/)  
+💻 **Source Code:** [Original GitHub Repository](https://github.com/tony-kobs/JoJo-team-project)  
+
+---
+
+### 📖 Project Idea & Description
+A modern landing page and web platform built to promote specialty coffee culture, highlight premium coffee blends, and collect customer testimonials.
+
+### ✨ Functionality
+* Adaptive pixel-perfect design across all devices (mobile, tablet, desktop).
+* Clean, integrated semantic HTML5 markup.
+* Animated section displaying verified user testimonials.
+
+### 🛠 Technologies Used
+* **Markup & Styling:** HTML5, CSS3, Sass
+* **Design & Collaboration:** UI/UX Figma, GitHub, Teamwork Tools
+
+### 🏆 Key Achievements
+* Engineered the **"Testimonials"** layout from scratch using clean, valid semantic HTML and modular CSS components.
+* Ensured **100% cross-browser compatibility** and strict adherence to the initial UI/UX Figma design constraints.
+* Maintained consistent component architecture within a Git-managed collaborative environment.
+
+---
 
 ### Team / Contributors:
+
 * [Antony Kobys](https://github.com/tony-kobs)
 * [groteskzp](https://github.com/groteskzp)
 * [KiraSpace777](https://github.com/KiraSpace777)
@@ -14,6 +39,7 @@
 * [dmytro-dobrotvorskyi](https://github.com/dmytro-dobrotvorskyi)
 * [ViktorMatviichuk](https://github.com/ViktorMatviichuk)
 
+---
 
 # 📘 Style Guide для project
 
