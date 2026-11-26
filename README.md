@@ -1,6 +1,18 @@
 ## COPY OF GROUP PROJECT (SOURCE):
-`https://github.com/tony-kobs/JoJo-team-project`
-`https://tony-kobs.github.io/JoJo-team-project/`
+* [GIT:      https://github.com/tony-kobs/JoJo-team-project](https://github.com/tony-kobs/JoJo-team-project)
+* [LivePage: https://tony-kobs.github.io/JoJo-team-project/](https://tony-kobs.github.io/JoJo-team-project/)
+
+
+### Team / Contributors:
+* [Antony Kobys](https://github.com/tony-kobs)
+* [groteskzp](https://github.com/groteskzp)
+* [KiraSpace777](https://github.com/KiraSpace777)
+* [alinakvitochka](https://github.com/alinakvitochka)
+* [AdamPershyi](https://github.com/AdamPershyi)
+* [Meth0ne](https://github.com/Meth0ne)
+* [AlexandrPavlenko-ctrl](https://github.com/AlexandrPavlenko-ctrl)
+* [dmytro-dobrotvorskyi](https://github.com/dmytro-dobrotvorskyi)
+* [ViktorMatviichuk](https://github.com/ViktorMatviichuk)
 
 
 # 📘 Style Guide для project
@@ -203,16 +215,5 @@ git merge main
 - Якщо щось ламається — пишемо у командний чат, не пушимо в `main` «як є».
 - Якщо сумніваєтесь у назві класу чи рішенні — запитайте в команди.
 - У PR завжди пишіть опис: що зробили, стан адаптиву, чи є баги.
-
-### Team / Contributors:
-* [Antony Kobys](https://github.com/tony-kobs)
-* [groteskzp](https://github.com/groteskzp)
-* [KiraSpace777](https://github.com/KiraSpace777)
-* [alinakvitochka](https://github.com/alinakvitochka)
-* [AdamPershyi](https://github.com/AdamPershyi)
-* [Meth0ne](https://github.com/Meth0ne)
-* [AlexandrPavlenko-ctrl](https://github.com/AlexandrPavlenko-ctrl)
-* [dmytro-dobrotvorskyi](https://github.com/dmytro-dobrotvorskyi)
-* [ViktorMatviichuk](https://github.com/ViktorMatviichuk)
 
 ---
