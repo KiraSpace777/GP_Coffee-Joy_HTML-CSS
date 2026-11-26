@@ -1,6 +1,9 @@
-# 📘 Style Guide для project
+## COPY OF GROUP PROJECT (SOURCE):
+`https://github.com/tony-kobs/JoJo-team-project`
+`https://tony-kobs.github.io/JoJo-team-project/`
 
----
+
+# 📘 Style Guide для project
 
 ## 1. GitHub Flow
 
