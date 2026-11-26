@@ -1,6 +1,6 @@
 ## COPY OF GROUP PROJECT (SOURCE):
-* [GIT:      https://github.com/tony-kobs/JoJo-team-project](https://github.com/tony-kobs/JoJo-team-project)
-* [LivePage: https://tony-kobs.github.io/JoJo-team-project/](https://tony-kobs.github.io/JoJo-team-project/)
+* GIT:      [https://github.com/tony-kobs/JoJo-team-project](https://github.com/tony-kobs/JoJo-team-project)
+* LivePage: [https://tony-kobs.github.io/JoJo-team-project/](https://tony-kobs.github.io/JoJo-team-project/)
 
 
 ### Team / Contributors:
