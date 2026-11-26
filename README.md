@@ -204,4 +204,15 @@ git merge main
 - Якщо сумніваєтесь у назві класу чи рішенні — запитайте в команди.
 - У PR завжди пишіть опис: що зробили, стан адаптиву, чи є баги.
 
+### Team / Contributors:
+* [Antony Kobys](https://github.com/tony-kobs)
+* [groteskzp](https://github.com/groteskzp)
+* [KiraSpace777](https://github.com/KiraSpace777)
+* [alinakvitochka](https://github.com/alinakvitochka)
+* [AdamPershyi](https://github.com/AdamPershyi)
+* [Meth0ne](https://github.com/Meth0ne)
+* [AlexandrPavlenko-ctrl](https://github.com/AlexandrPavlenko-ctrl)
+* [dmytro-dobrotvorskyi](https://github.com/dmytro-dobrotvorskyi)
+* [ViktorMatviichuk](https://github.com/ViktorMatviichuk)
+
 ---
